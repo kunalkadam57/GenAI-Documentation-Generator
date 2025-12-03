@@ -239,7 +239,7 @@ if generate_btn and uploaded_files:
                 "md": None,
                 "docx": None,
                 "confidence": None
-            }
+            } 
             # If backend is configured, call it
             if USE_BACKEND:
                 try:
