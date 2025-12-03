@@ -1,0 +1,2 @@
+# GenAI-Documentation-Generator
+AI-driven documentation generator that transforms raw JSON metadata from Azure Data Factory, Synapse, and Fabric pipelines into professional technical documentation. Users simply upload their pipeline JSON files through a Streamlit interface, and the system cleans, validates, and processes the metadata before sending it to AI for intelligent summarization. The tool delivers accurate, consistent, and ready-to-use documentation in formats like Markdown and DOCX—significantly reducing manual effort and improving documentation quality.
